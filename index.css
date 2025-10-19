@@ -1,0 +1,50 @@
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 100px;
+    color: khaki;
+    background-image: url("./Images/image\ 1.jpeg");
+    
+}
+
+body {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+h2 {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    color: white;
+}
+
+#brush {
+    background-color: rgb(146, 238, 146);
+}
+
+#frames {
+    background-color: pink;
+}
+
+#paint {
+    background-color: lightblue;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.spanner {
+    color: blue;
+    font-weight: bold;
+
+}
